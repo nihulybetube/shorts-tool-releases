@@ -1,7 +1,7 @@
 {
  "format": 1,
- "latest": "4.50.16",
- "updated": "2026-12-25",
+ "latest": "4.52.0",
+ "updated": "2026-12-29",
  "releases": [
   {
    "version": "4.7.13",
@@ -30,6 +30,13 @@
    "must_not_skip": false,
    "path": "releases/4.50.16",
    "date": "2026-12-25"
+  },
+  {
+   "version": "4.52.0",
+   "previous": "4.50.16",
+   "must_not_skip": false,
+   "path": "releases/4.52.0",
+   "date": "2026-12-29"
   }
  ]
 }
